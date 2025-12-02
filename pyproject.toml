@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctsmjax"
+version = "1.0.0"
+description = "Inference in Gaussian-Approximate Stochastic State Space Models"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Phillip Brinck Vetter", email = "pbrve@dtu.dk" }
+    ]
+requires-python = " >= 3.10"
+dependencies = [jax, diffrax]
+
+[project.urls]
+Homepage = "https://github.com/phillipbvetter/ctsmJAX"
+Issues = "https://github.com/phillipbvetter/ctsmJAX/issues"

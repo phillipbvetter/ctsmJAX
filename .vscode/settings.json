@@ -1,0 +1,56 @@
+{
+    "saveEditorLayout.list": [
+        {
+            "name": "Rstudio",
+            "documents": [
+                {
+                    "fsPath": "/Users/pbrve/DTU/postdoc/projects/Innotech/angelholm/r/file7_deliverable_plots.Rmd",
+                    "column": 1,
+                    "pinned": false
+                },
+                {
+                    "fsPath": "/Users/pbrve/DTU/postdoc/projects/Innotech/angelholm/r/file6_model_formulation.Rmd",
+                    "column": 1,
+                    "pinned": false
+                },
+                {
+                    "fsPath": "/Users/pbrve/github/ctsmTMB/maintenance/ctsmTMB_webpage.Rmd",
+                    "column": 4,
+                    "pinned": false
+                },
+                {
+                    "fsPath": "/Users/pbrve/github/ctsmTMB/maintenance/ctsmTMB_package_dev.Rmd",
+                    "column": 4,
+                    "pinned": false
+                }
+            ],
+            "layout": {
+                "orientation": 0,
+                "groups": [
+                    {
+                        "size": 1049
+                    },
+                    {
+                        "size": 1686,
+                        "groups": [
+                            {
+                                "size": 817,
+                                "groups": [
+                                    {
+                                        "size": 842
+                                    },
+                                    {
+                                        "size": 844
+                                    }
+                                ]
+                            },
+                            {
+                                "size": 817
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

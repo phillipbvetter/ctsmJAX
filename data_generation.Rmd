@@ -1,0 +1,41 @@
+```{r}
+library(ggplot2)
+library(patchwork)
+library(dplyr)
+library(reshape2)
+devtools::load_all("~/github/ctsmTMB")
+.swd()
+# library(ctsmTMB)
+
+############################################################
+# Data simulation
+############################################################
+
+# Simulate data using Euler Maruyama
+set.seed(20)
+true.pars = c(theta=10, mu=1, sigma_x=1, sigma_y=0.1)
+# 
+dt.sim = 1e-4
+t.sim = seq(0,1,by=dt.sim)
+dw = rnorm(length(t.sim)-1,sd=sqrt(dt.sim))
+u.sim = cumsum(rnorm(length(t.sim),sd=0.05))
+x.sim = 3
+for(i in 1:(length(t.sim)-1)) {
+  x.sim[i+1] = x.sim[i] + true.pars["theta"]*(true.pars["mu"]-x.sim[i]+u.sim[i])*dt.sim + true.pars["sigma_x"]*dw[i]
+}
+df.sim <- data.frame(
+  t = t.sim,
+  u = u.sim,
+  x = x.sim
+)
+
+# Extract simulation at observations time points, and create observations by adding noise
+dt.obs = 1e-4
+ids = seq(1,length(t.sim),by=round(dt.obs / dt.sim))
+df.obs <- df.sim[ids,]
+df.obs$y = df.obs$x + true.pars["sigma_y"] * rnorm(nrow(df.obs))
+ ```
+
+```{r}
+write.csv(df.obs, file="data/simulated_data.csv", row.names=FALSE)
+ ```
